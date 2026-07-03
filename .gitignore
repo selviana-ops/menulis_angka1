@@ -1,0 +1,10 @@
+# Sistem operasi
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+
+# Arsip lokal
+*.zip
